@@ -1,0 +1,13 @@
+# Build output
+bin/
+obj/
+
+# Packaged Thunderstore zips (built by package.ps1)
+dist/
+
+# IDE / user files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
