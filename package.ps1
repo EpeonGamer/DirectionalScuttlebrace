@@ -4,11 +4,11 @@ $ErrorActionPreference = 'Stop'
 $root = $PSScriptRoot
 
 $manifestPath = Join-Path $root 'thunderstore\manifest.json'
-$iconPath     = Join-Path $root 'thunderstore\icon.png'
+$iconPath     = Join-Path $root 'icon.png'
 $sourcePath   = Join-Path $root 'src\DirectionalScuttlebrace.cs'
 
 if (-not (Test-Path $iconPath)) {
-    throw "Missing thunderstore\icon.png (Thunderstore needs a 256x256 PNG)."
+    throw "Missing icon.png in the repo root (Thunderstore needs a 256x256 PNG)."
 }
 
 # Keep the manifest version and the plugin version in step.

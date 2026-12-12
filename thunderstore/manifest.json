@@ -1,7 +1,7 @@
 {
   "name": "DirectionalScuttlebrace",
   "version_number": "1.0.0",
-  "website_url": "",
+  "website_url": "https://github.com/EpeonGamer/DirectionalScuttlebrace",
   "description": "Choose which way Scuttlebrace sends you: hold Left or Right while you scuttle.",
   "dependencies": [
     "BepInEx-BepInExPack_Silksong-5.4.2304"

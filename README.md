@@ -61,7 +61,7 @@ By default the project looks for BepInEx in Gale's `Default` Silksong profile an
 dotnet build src -c Release -p:BepInExCore="D:\path\to\BepInEx\core" -p:GameManaged="D:\path\to\Hollow Knight Silksong_Data\Managed"
 ```
 
-To make a Thunderstore upload, add a 256×256 `thunderstore\icon.png` and run:
+To make a Thunderstore upload (uses the 256×256 `icon.png` in the repo root), run:
 
 ```powershell
 .\package.ps1
